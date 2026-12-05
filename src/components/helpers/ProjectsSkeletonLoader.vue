@@ -2,7 +2,7 @@
   <div class="row g-4">
     <div v-for="i in 2" :key="i" class="col-md-6">
       <div
-        class="card h-100 border-0 bg-light shadow-sm overflow-hidden"
+        class="card h-100 surface-card project-skeleton-card overflow-hidden"
         aria-hidden="true"
       >
         <div class="project-image-placeholder placeholder-glow">
@@ -32,8 +32,18 @@
 </template>
 
 <style scoped>
+.project-skeleton-card {
+  --surface-card-border: rgba(var(--color-muted-rgb), 0.13);
+  --surface-card-background: var(--color-surface);
+  --surface-card-shadow: none;
+}
+
 .project-image-placeholder {
   height: 180px;
-  background-color: #e9ecef;
+  background-color: var(--color-surface-deep);
+}
+
+.placeholder {
+  background-color: rgba(var(--color-muted-rgb), 0.18);
 }
 </style>

@@ -1,14 +1,22 @@
-// Background colors
-$bg-white: #ffffff;
-$bg-gray: #f8f9fa;
-$bg-light-blue: #568ea6;
-$bg-dark-blue: #305f72;
+$bg-page: #0b1120;
+$bg-deep: #0f172a;
+$bg-surface: #1e293b;
+$bg-disabled: #111827;
+$bg-light-blue: #38bdf8;
+$bg-dark-blue: #0284c7;
 
-// Text colors
-$text-white: #ffffff;
-$text-purple: #786fa6;
-$text-light-blue: #568ea6;
+$text-white: #f8fafc;
+$text-muted: #94a3b8;
+$text-subtle: #64748b;
+
+$border-subtle: rgba(255, 255, 255, 0.08);
+$radius-control: 0.75rem;
+$radius-card: 1rem;
+$radius-feature: 1.5rem;
+$radius-pill: 999px;
+$shadow-card: 0 16px 48px rgba(2, 6, 23, 0.12);
+$shadow-card-hover: 0 20px 52px rgba(2, 6, 23, 0.24);
 
 .text-light-blue {
-  color: $text-light-blue;
+  color: var(--color-accent);
 }

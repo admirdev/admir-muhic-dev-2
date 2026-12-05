@@ -8,7 +8,7 @@
 </template>
 
 <script setup>
-const props = defineProps({
+defineProps({
   loading: {
     type: Boolean,
     required: true,
@@ -20,9 +20,3 @@ defineOptions({
   name: "GeneralInfoSkeletonLoader",
 });
 </script>
-
-<style scoped lang="scss">
-@import "@/styles/components/_border.scss";
-
-// No additional CSS needed - using Bootstrap classes
-</style>

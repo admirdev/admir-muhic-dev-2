@@ -8,7 +8,7 @@ import "bootstrap";
 import "bootstrap-icons/font/bootstrap-icons.min.css";
 
 // Local imports
-import "./style.css";
+import "./styles/_main.scss";
 import App from "./App.vue";
 import router from "./router";
 

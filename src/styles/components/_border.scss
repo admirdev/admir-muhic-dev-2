@@ -1,4 +1,4 @@
-@import "../variables/_colors.scss";
+@use "../variables/colors" as *;
 
 .border-light-blue {
   border-color: $bg-light-blue !important;

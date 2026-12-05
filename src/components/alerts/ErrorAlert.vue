@@ -17,5 +17,3 @@ defineOptions({
   name: "ErrorAlert",
 });
 </script>
-
-<style scoped lang="scss"></style>

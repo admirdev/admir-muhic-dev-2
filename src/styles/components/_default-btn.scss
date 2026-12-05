@@ -1,4 +1,90 @@
-@import "../variables/_colors.scss";
+@use "../variables/colors" as *;
+
+.ui-button,
+.btn-default {
+  display: inline-flex;
+  min-height: 3.25rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  padding: 0.8rem 1.2rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius-control);
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease,
+    border-color 180ms ease,
+    background-color 180ms ease,
+    color 180ms ease;
+}
+
+.ui-button:hover {
+  transform: translateY(-2px);
+}
+
+.ui-button--primary {
+  background: var(--color-accent);
+  box-shadow: var(--shadow-accent-soft);
+  color: var(--color-accent-ink);
+}
+
+.ui-button--primary:hover,
+.ui-button--primary:focus-visible {
+  background: var(--color-accent-soft);
+  box-shadow: var(--shadow-accent);
+  color: var(--color-accent-ink);
+}
+
+.ui-button--secondary {
+  border-color: rgba(var(--color-muted-rgb), 0.24);
+  background: rgba(var(--color-deep-rgb), 0.35);
+  color: var(--color-text-secondary);
+}
+
+.ui-button--secondary:hover,
+.ui-button--secondary:focus-visible {
+  border-color: rgba(var(--color-accent-rgb), 0.55);
+  background: rgba(var(--color-surface-rgb), 0.75);
+  color: var(--color-text-primary);
+}
+
+.ui-button--nav {
+  min-height: auto;
+  padding: 0.6rem 1rem;
+  border-color: rgba(var(--color-accent-rgb), 0.45);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--color-accent);
+}
+
+.ui-button--nav:hover,
+.ui-button--nav:focus-visible,
+.ui-button--nav.router-link-active {
+  border-color: var(--color-accent);
+  background: var(--color-accent);
+  color: var(--color-page);
+}
+
+.ui-button-link {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--color-accent);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 180ms ease, gap 180ms ease;
+}
+
+.ui-button-link:hover,
+.ui-button-link:focus-visible {
+  gap: 0.7rem;
+  color: var(--color-accent-soft);
+}
 
 .btn-default {
   color: $text-white;
@@ -7,5 +93,21 @@
   &:hover {
     color: $text-white;
     background-color: $bg-dark-blue;
+  }
+}
+
+button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ui-button,
+  .ui-button-link {
+    transition: none;
+  }
+
+  .ui-button:hover {
+    transform: none;
   }
 }

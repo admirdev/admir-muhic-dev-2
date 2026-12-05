@@ -1,7 +1,146 @@
-// Variables
-@import "./variables/_colors.scss";
+@use "./variables/colors" as *;
+@use "./components/default-btn";
+@use "./components/badge";
+@use "./components/border";
+@use "./components/cards";
+@use "./components/forms";
+@use "./components/typography";
 
-// Components
-@import "./components/_default-btn.scss";
-@import "./components/_badge.scss";
-@import "./components/_border.scss";
+:root {
+  color-scheme: dark;
+  --page-max-width: 1320px;
+  --page-gutter: 1.5rem;
+  --color-page: #{$bg-page};
+  --color-surface: #{$bg-surface};
+  --color-surface-deep: #{$bg-deep};
+  --color-deep: #{$bg-deep};
+  --color-disabled-surface: #{$bg-disabled};
+  --color-text-primary: #{$text-white};
+  --color-text-secondary: #cbd5e1;
+  --color-text-muted: #{$text-muted};
+  --color-text-subtle: #{$text-subtle};
+  --color-accent: #{$bg-light-blue};
+  --color-accent-soft: #7dd3fc;
+  --color-accent-ink: #082f49;
+  --color-success: #34d399;
+  --color-danger: #fca5a5;
+  --color-danger-light: #fecaca;
+  --color-danger-soft: #fda4af;
+  --color-glow-blue: #0ea5e9;
+  --color-glow-indigo: #6366f1;
+  --color-tech: #b6dff0;
+  --color-tech-soft: #a5dff8;
+  --color-panel-border: rgba(255, 255, 255, 0.16);
+  --color-border-subtle: #{$border-subtle};
+  --color-border-strong: rgba(255, 255, 255, 0.12);
+  --color-surface-rgb: 30, 41, 59;
+  --color-page-rgb: 11, 17, 32;
+  --color-deep-rgb: 15, 23, 42;
+  --color-accent-rgb: 56, 189, 248;
+  --color-muted-rgb: 148, 163, 184;
+  --color-shadow-rgb: 2, 6, 23;
+  --color-indigo-rgb: 99, 102, 241;
+  --color-success-rgb: 52, 211, 153;
+  --color-danger-rgb: 248, 113, 113;
+  --color-danger-surface-rgb: 127, 29, 29;
+  --color-glow-blue-rgb: 14, 165, 233;
+  --color-pale-blue: #bae6fd;
+  --space-page-section: clamp(4.5rem, 8vw, 7rem);
+  --space-page-header-bottom: clamp(2.5rem, 5vw, 4.5rem);
+  --space-section-heading-top: 2.5rem;
+  --space-section-heading-bottom: 1.25rem;
+  --space-card-padding: 1.75rem;
+  --space-card-stack-gap: 1.25rem;
+  --space-card-heading-gap: 0.9rem;
+  --space-card-heading-bottom: 1.1rem;
+  --portfolio-glow-size: 34rem;
+  --radius-control: #{$radius-control};
+  --radius-sm: 0.65rem;
+  --radius-icon: 0.85rem;
+  --radius-menu: 0.9rem;
+  --radius-glow: 2rem;
+  --radius-project: 1.25rem;
+  --radius-card: #{$radius-card};
+  --radius-feature: #{$radius-feature};
+  --radius-pill: #{$radius-pill};
+  --shadow-card: #{$shadow-card};
+  --shadow-card-hover: #{$shadow-card-hover};
+  --shadow-card-project: 0 16px 45px rgba(var(--color-shadow-rgb), 0.12);
+  --shadow-card-project-hover: 0 20px 55px rgba(var(--color-shadow-rgb), 0.3),
+    0 0 28px rgba(var(--color-accent-rgb), 0.08);
+  --shadow-card-profile: 0 30px 90px rgba(var(--color-shadow-rgb), 0.32);
+  --shadow-card-architecture-hover: var(--shadow-card-hover),
+    0 0 24px rgba(var(--color-accent-rgb), 0.05);
+  --shadow-focus-ring: 0 0 0 0.2rem rgba(var(--color-accent-rgb), 0.25);
+  --shadow-field-inset: inset 0 1px 0 rgba(255, 255, 255, 0.025);
+  --shadow-field-focus: 0 0 0 0.22rem rgba(var(--color-accent-rgb), 0.16);
+  --shadow-accent-dot: 0 0 0.7rem rgba(var(--color-accent-rgb), 0.8);
+  --shadow-accent: 0 10px 32px rgba(var(--color-accent-rgb), 0.28);
+  --shadow-accent-soft: 0 8px 26px rgba(var(--color-glow-blue-rgb), 0.14);
+  --bs-body-bg: var(--color-page);
+  --bs-body-color: var(--color-text-primary);
+  --bs-body-color-rgb: 248, 250, 252;
+  --bs-emphasis-color: var(--color-text-primary);
+  --bs-emphasis-color-rgb: 248, 250, 252;
+  --bs-secondary-color: var(--color-text-muted);
+  --bs-secondary-color-rgb: 148, 163, 184;
+  --bs-secondary-bg: var(--color-surface);
+  --bs-tertiary-bg: var(--color-surface);
+  --bs-border-color: var(--color-border-subtle);
+  --bs-border-color-translucent: var(--color-border-strong);
+  --bs-heading-color: var(--color-text-primary);
+  --bs-primary: var(--color-accent);
+  --bs-primary-rgb: 56, 189, 248;
+  --bs-info: var(--color-accent);
+  --bs-info-rgb: 56, 189, 248;
+  --bs-link-color: var(--color-accent);
+  --bs-link-hover-color: var(--color-accent-soft);
+  --bs-card-bg: var(--color-surface);
+  --bs-card-color: var(--color-text-primary);
+  --bs-card-border-color: var(--color-border-subtle);
+  --bs-modal-bg: var(--color-surface);
+  --bs-offcanvas-bg: var(--color-surface);
+  --bs-popover-bg: var(--color-surface);
+}
+
+.page-container {
+  width: min(
+    calc(100% - var(--page-gutter) - var(--page-gutter)),
+    var(--page-max-width)
+  );
+  max-width: var(--page-max-width);
+  margin-inline: auto;
+}
+
+.portfolio-page {
+  min-height: calc(100vh - 76px);
+  overflow: hidden;
+  background:
+    radial-gradient(
+      ellipse at 82% 0%,
+      rgba(var(--color-accent-rgb), 0.055),
+      transparent var(--portfolio-glow-size)
+    ),
+    var(--bs-body-bg);
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+}
+
+body {
+  background-color: var(--bs-body-bg);
+  color: var(--bs-body-color);
+  font-family: "Inter", sans-serif;
+}
+
+.text-dark {
+  color: var(--bs-body-color) !important;
+}
+
+.bg-white,
+.bg-light {
+  background-color: var(--bs-tertiary-bg) !important;
+}

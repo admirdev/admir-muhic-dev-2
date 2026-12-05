@@ -1,0 +1,52 @@
+.page-section {
+  padding-block: var(--space-page-section);
+}
+
+.page-header {
+  max-width: 760px;
+}
+
+.page-header--separated {
+  margin-bottom: var(--space-page-header-bottom);
+}
+
+.section-eyebrow {
+  margin: 0;
+  color: var(--color-accent);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+}
+
+.page-title {
+  margin: 0.9rem 0 1.2rem;
+  color: var(--color-text-primary);
+  font-size: clamp(3.2rem, 7vw, 5.5rem);
+  font-weight: 700;
+  letter-spacing: -0.075em;
+  line-height: 1;
+}
+
+.page-title-accent {
+  color: var(--color-accent);
+}
+
+.section-title {
+  margin: 0.6rem 0 0;
+  color: var(--color-text-primary);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 650;
+  letter-spacing: -0.04em;
+}
+
+.section-description {
+  color: var(--color-text-muted);
+  line-height: 1.8;
+}
+
+.page-intro {
+  max-width: 62ch;
+  margin: 0;
+  font-size: 1.05rem;
+}

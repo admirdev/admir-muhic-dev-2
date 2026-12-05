@@ -1,5 +1,5 @@
 <template>
-  <div class="container my-5 shadow p-5 bg-white rounded border-top border-light-blue border-5">
+  <div class="container page-container my-5 shadow p-5 bg-white rounded border-top border-light-blue border-5">
     <div class="row">
       <div class="col-lg-5">
         <h2 class="display-6 fw-bold text-dark text-uppercase mb-4">
@@ -26,24 +26,47 @@
       </div>
 
       <div class="col-lg-7">
-        <form @submit.prevent="handleSubmit" novalidate>
+        <form class="contact-form" @submit.prevent="handleSubmit" novalidate>
           <div class="row g-3">
-            <div class="col-md-6 text-light-blue">
-              <label class="form-label small fw-bold">Namn</label>
-              <input v-model="formData.name" type="text" class="form-control bg-light border-0"
-                :disabled="isLoading || cooldownTimer > 0" required />
+            <div class="col-md-6">
+              <label for="contact-name" class="form-label contact-label">Namn</label>
+              <input
+                id="contact-name"
+                v-model="formData.name"
+                type="text"
+                class="form-control"
+                autocomplete="name"
+                placeholder="Ditt namn"
+                :disabled="isLoading || cooldownTimer > 0"
+                required
+              />
             </div>
 
-            <div class="col-md-6 text-light-blue">
-              <label class="form-label small fw-bold">E-post</label>
-              <input v-model="formData.email" type="email" class="form-control bg-light border-0"
-                :disabled="isLoading || cooldownTimer > 0" required />
+            <div class="col-md-6">
+              <label for="contact-email" class="form-label contact-label">E-post</label>
+              <input
+                id="contact-email"
+                v-model="formData.email"
+                type="email"
+                class="form-control"
+                autocomplete="email"
+                placeholder="namn@exempel.se"
+                :disabled="isLoading || cooldownTimer > 0"
+                required
+              />
             </div>
 
-            <div class="col-12 text-light-blue">
-              <label class="form-label small fw-bold">Meddelande</label>
-              <textarea v-model="formData.message" class="form-control bg-light border-0" rows="4"
-                :disabled="isLoading || cooldownTimer > 0" required></textarea>
+            <div class="col-12">
+              <label for="contact-message" class="form-label contact-label">Meddelande</label>
+              <textarea
+                id="contact-message"
+                v-model="formData.message"
+                class="form-control"
+                rows="4"
+                placeholder="Skriv några rader..."
+                :disabled="isLoading || cooldownTimer > 0"
+                required
+              ></textarea>
             </div>
 
             <!-- Feedback-meddelanden -->
@@ -143,14 +166,3 @@ const handleSubmit = async () => {
   }
 };
 </script>
-
-<style lang="scss" scoped>
-@import "@/styles/variables/_colors.scss";
-@import "@/styles/components/_default-btn.scss";
-@import "@/styles/components/_border.scss";
-
-button:disabled {
-  opacity: 0.65;
-  cursor: not-allowed;
-}
-</style>

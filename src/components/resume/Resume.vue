@@ -1,160 +1,308 @@
 <template>
-  <div class="container my-5 shadow p-5 bg-white rounded border-top border-light-blue border-5">
-    <header class="row mb-5 pb-4 border-bottom">
-      <div class="col-md-8">
-        <h1 class="display-5 fw-bold text-dark text-uppercase mb-1">
-          Admir Muhić
-        </h1>
-        <p class="h4 text-light-blue fw-light">Systemutvecklare</p>
-      </div>
-      <div class="col-md-4 text-md-end pt-2">
-        <div class="contact-list list-unstyled small">
-          <div class="mb-1">
-            <i class="bi bi-envelope-fill text-light-blue text-light-blue me-2"></i><a href="mailto:admir@admirmuhic.se"
-              class="text-decoration-none text-reset">admir@admirmuhic.se</a>
-          </div>
-          <div>
-            <i class="bi bi-linkedin text-light-blue me-2"></i><a href="https://linkedin.com/in/admir-muhić-a17b11109"
-              target="_blank" class="text-decoration-none text-reset">
-              linkedin.com/in/admir-muhić-a17b11109
+  <main class="portfolio-page">
+    <section class="page-section" aria-labelledby="resume-name">
+      <div class="page-container">
+        <header class="page-header">
+          <p class="section-eyebrow">CURRICULUM VITAE · SYSTEMUTVECKLARE</p>
+          <h1 id="resume-name" class="page-title">Admir Muhić</h1>
+
+          <nav class="resume-contact-links" aria-label="Kontaktuppgifter">
+            <a class="resume-contact-link" href="mailto:admir@admirmuhic.se">
+              <i class="bi bi-envelope" aria-hidden="true"></i>
+              <span>admir@admirmuhic.se</span>
             </a>
-          </div>
+            <a
+              class="resume-contact-link"
+              href="https://linkedin.com/in/admir-muhić-a17b11109"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="bi bi-linkedin" aria-hidden="true"></i>
+              <span>LinkedIn</span>
+              <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </nav>
+        </header>
+
+        <header class="resume-column-heading">
+          <p class="section-eyebrow">ERFARENHET / 01</p>
+          <h2 id="experience-title" class="section-title">
+            Arbetslivserfarenhet
+          </h2>
+        </header>
+
+        <div class="resume-grid">
+          <section class="resume-experience" aria-labelledby="experience-title">
+            <div class="surface-card-stack">
+              <article class="surface-card surface-card--interactive surface-card--column surface-card--padded">
+                <p class="experience-index">01 / 2020 – NU</p>
+                <h3 class="experience-title">itm8 Sverige</h3>
+                <p class="experience-role">Systemutvecklare</p>
+                <p class="experience-description">
+                  Utveckling och förvaltning av Region Skånes intranät samt
+                  externwebb. Fokus på nyutveckling och optimering i miljöer med
+                  höga krav på säkerhet och tillgänglighet.
+                </p>
+                <div class="tech-badges" aria-label="Tekniker">
+                  <span class="tech-badge">.NET (C#)</span>
+                  <span class="tech-badge">Vue.js</span>
+                  <span class="tech-badge">SQL Server</span>
+                  <span class="tech-badge">Optimizely CMS</span>
+                </div>
+              </article>
+
+              <article class="surface-card surface-card--interactive surface-card--column surface-card--padded">
+                <p class="experience-index">02 / 2017 – 2020</p>
+                <h3 class="experience-title">Visma Consulting</h3>
+                <p class="experience-role">Systemutvecklare</p>
+                <p class="experience-description">
+                  Fullstack-utveckling av orderhanteringssystem för Nilsson
+                  Stenhuggeri samt webbapplikationer för lokala energibolag som
+                  Olofströms Kraft.
+                </p>
+                <div class="tech-badges" aria-label="Tekniker">
+                  <span class="tech-badge">.NET</span>
+                  <span class="tech-badge">Angular 2+</span>
+                  <span class="tech-badge">SQL</span>
+                </div>
+              </article>
+
+              <article class="surface-card surface-card--interactive surface-card--column surface-card--padded">
+                <p class="experience-index">03 / 2017</p>
+                <h3 class="experience-title">Appcorn</h3>
+                <p class="experience-role">Systemutvecklare</p>
+                <p class="experience-description">
+                  Utveckling av Android-applikation för Tekniska Verken riktad
+                  mot deras slutkunder.
+                </p>
+                <div class="tech-badges" aria-label="Tekniker">
+                  <span class="tech-badge">Android SDK</span>
+                  <span class="tech-badge">Java</span>
+                  <span class="tech-badge">AngularJS</span>
+                </div>
+              </article>
+
+              <article class="surface-card surface-card--interactive surface-card--column surface-card--padded">
+                <p class="experience-index">04 / 2016</p>
+                <h3 class="experience-title">Erisma Technologies</h3>
+                <p class="experience-role">Systemutvecklare</p>
+                <p class="experience-description">
+                  Programutveckling samt kundanpassning av arbetsordersystemet
+                  Mobigo.
+                </p>
+                <div class="tech-badges" aria-label="Tekniker">
+                  <span class="tech-badge">JavaScript</span>
+                  <span class="tech-badge">VBScript</span>
+                  <span class="tech-badge">HTML5</span>
+                  <span class="tech-badge">CSS</span>
+                  <span class="tech-badge">C#</span>
+                  <span class="tech-badge">SQL</span>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <aside class="resume-sidebar surface-card-stack" aria-label="Kompetens och övrigt">
+            <section class="surface-card surface-card--interactive surface-card--column surface-card--padded">
+              <header class="surface-card-heading">
+                <span class="surface-card-icon">
+                  <i class="bi bi-code-slash" aria-hidden="true"></i>
+                </span>
+                <div>
+                  <p class="section-eyebrow">02 / SKILLS</p>
+                  <h2 class="surface-card-title">Kompetens</h2>
+                </div>
+              </header>
+
+              <div class="skill-group">
+                <h3 class="skill-group-title">Programspråk</h3>
+                <div class="tech-badges" aria-label="Programspråk">
+                  <span class="tech-badge">C#</span>
+                  <span class="tech-badge">JavaScript</span>
+                  <span class="tech-badge">HTML/CSS</span>
+                  <span class="tech-badge">SQL</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <h3 class="skill-group-title">Ramverk &amp; Bibliotek</h3>
+                <div class="tech-badges" aria-label="Ramverk och bibliotek">
+                  <span class="tech-badge">.NET</span>
+                  <span class="tech-badge">Vue.js</span>
+                  <span class="tech-badge">Angular</span>
+                  <span class="tech-badge">Bootstrap</span>
+                  <span class="tech-badge">Optimizely CMS</span>
+                </div>
+              </div>
+            </section>
+
+            <section class="surface-card surface-card--interactive surface-card--column surface-card--padded">
+              <header class="surface-card-heading">
+                <span class="surface-card-icon">
+                  <i class="bi bi-mortarboard" aria-hidden="true"></i>
+                </span>
+                <div>
+                  <p class="section-eyebrow">03 / EDUCATION</p>
+                  <h2 class="surface-card-title">Utbildning</h2>
+                </div>
+              </header>
+
+              <div class="resume-detail">
+                <h3 class="resume-detail-title">Högskolan Kristianstad</h3>
+                <p class="resume-detail-description">
+                  Kandidatexamen i datavetenskap
+                </p>
+                <p class="resume-detail-period">2013 – 2016</p>
+              </div>
+            </section>
+
+            <section class="surface-card surface-card--interactive surface-card--column surface-card--padded">
+              <header class="surface-card-heading">
+                <span class="surface-card-icon">
+                  <i class="bi bi-stars" aria-hidden="true"></i>
+                </span>
+                <div>
+                  <p class="section-eyebrow">04 / ENGAGEMENT</p>
+                  <h2 class="surface-card-title">Övrigt</h2>
+                </div>
+              </header>
+
+              <div class="other-list">
+                <article class="other-item">
+                  <h3 class="resume-detail-title">Programråd</h3>
+                  <p class="resume-detail-description">Högskolan Kristianstad</p>
+                  <p class="resume-detail-period">2017 – Nu</p>
+                </article>
+                <article class="other-item">
+                  <h3 class="resume-detail-title">CoderDojo Handledare</h3>
+                  <p class="resume-detail-description">Kreativum Karlshamn</p>
+                  <p class="resume-detail-period">2017</p>
+                </article>
+              </div>
+            </section>
+          </aside>
         </div>
       </div>
-    </header>
-
-    <div class="row">
-      <main class="col-lg-8 pe-lg-5">
-        <section class="mb-5">
-          <h2 class="h4 text-uppercase fw-bold mb-4">Arbetslivserfarenhet</h2>
-
-          <div class="experience-item mb-4">
-            <div class="d-flex justify-content-between align-items-baseline">
-              <h3 class="h5 fw-bold mb-0">itm8 Sverige</h3>
-              <span class="text-muted small">2020 - Nu</span>
-            </div>
-            <p class="text-light-blue small mb-2">Systemutvecklare</p>
-            <p class="text-muted small">
-              Utveckling och förvaltning av Region Skånes intranät samt
-              externwebb. Fokus på nyutveckling och optimering i miljöer med
-              höga krav på säkerhet och tillgänglighet.
-            </p>
-            <div class="d-flex flex-wrap gap-2">
-              <span class="badge border text-light-blue">.NET (C#)</span>
-              <span class="badge border text-light-blue">Vue.js</span>
-              <span class="badge border text-light-blue">SQL Server</span>
-              <span class="badge border text-light-blue">Optimizely CMS</span>
-            </div>
-          </div>
-
-          <div class="experience-item mb-4">
-            <div class="d-flex justify-content-between align-items-baseline">
-              <h3 class="h5 fw-bold mb-0">Visma Consulting</h3>
-              <span class="text-muted small">2017 - 2020</span>
-            </div>
-            <p class="text-light-blue small mb-2">Systemutvecklare</p>
-            <p class="text-muted small">
-              Fullstack-utveckling av orderhanteringssystem för Nilssons
-              Stenhuggeri samt webbapplikationer för lokala energibolag som
-              Olofströms Kraft.
-            </p>
-            <div class="d-flex flex-wrap gap-2">
-              <span class="badge border text-light-blue">.NET</span>
-              <span class="badge border text-light-blue">Angular 2+</span>
-              <span class="badge border text-light-blue">TypeScript</span>
-              <span class="badge border text-light-blue">SQL</span>
-            </div>
-          </div>
-
-          <div class="experience-item mb-4">
-            <div class="d-flex justify-content-between align-items-baseline">
-              <h3 class="h5 fw-bold mb-0">Appcorn</h3>
-              <span class="text-muted small">2017 - 2017</span>
-            </div>
-            <p class="text-light-blue small mb-2">Systemutvecklare</p>
-            <p class="text-muted small">
-              Utveckling av Android-applikation för Tekniska Verken riktad mot
-              deras slutkunder.
-            </p>
-            <div class="d-flex flex-wrap gap-2">
-              <span class="badge border text-light-blue">Android SDK</span>
-              <span class="badge border text-light-blue">Java</span>
-              <span class="badge border text-light-blue">AngularJS</span>
-            </div>
-          </div>
-
-          <div class="experience-item mb-4">
-            <div class="d-flex justify-content-between align-items-baseline">
-              <h3 class="h5 fw-bold mb-0">Erisma Technologies</h3>
-              <span class="text-muted small">2016 - 2016</span>
-            </div>
-            <p class="text-light-blue small mb-2">Systemutvecklare</p>
-            <p class="text-muted small mb-2">
-              Programutveckling samt kundanpassning av arbetsordersystemet Mobigo.
-            </p>
-            <div class="d-flex flex-wrap gap-2">
-              <span class="badge border text-light-blue">JavaScript</span>
-              <span class="badge border text-light-blue">VBScript</span>
-              <span class="badge border text-light-blue">HTML5</span>
-              <span class="badge border text-light-blue">CSS</span>
-              <span class="badge border text-light-blue">C#</span>
-              <span class="badge border text-light-blue">SQL</span>
-            </div>
-          </div>
-        </section>
-      </main>
-
-      <aside class="col-lg-4 border-start ps-lg-4">
-        <section class="mb-5">
-          <h2 class="h5 text-uppercase fw-bold mb-3">Kompetens</h2>
-          <div class="mb-3">
-            <h6 class="small fw-bold text-dark">Programspråk</h6>
-            <p class="small text-muted">
-              C#, JavaScript, TypeScript, HTML/CSS, SQL
-            </p>
-          </div>
-          <div class="mb-3">
-            <h6 class="small fw-bold text-dark">Ramverk & Bibliotek</h6>
-            <p class="small text-muted">
-              .NET, Vue.js, Angular, Bootstrap, Optimizely CMS
-            </p>
-          </div>
-        </section>
-
-        <section class="mb-5">
-          <h2 class="h5 text-uppercase fw-bold mb-3">Utbildning</h2>
-          <div class="mb-2">
-            <h6 class="small fw-bold mb-0">Högskolan Kristianstad</h6>
-            <p class="small text-muted mb-0">Kandidatexamen i datavetenskap</p>
-            <p class="small text-muted italic">2013 - 2016</p>
-          </div>
-        </section>
-
-        <section>
-          <h2 class="h5 text-uppercase fw-bold mb-3">Övrigt</h2>
-          <div class="mb-3">
-            <h6 class="small fw-bold mb-1">Programråd</h6>
-            <p class="small text-muted mb-0">Högskolan Kristianstad</p>
-            <p class="small text-muted">2017 - Nu</p>
-          </div>
-          <div>
-            <h6 class="small fw-bold mb-1">CoderDojo Handledare</h6>
-            <p class="small text-muted">Kreativum Karlshamn, 2017</p>
-          </div>
-        </section>
-      </aside>
-    </div>
-  </div>
+    </section>
+  </main>
 </template>
 
 <style lang="scss" scoped>
-@import "@/styles/variables/_colors.scss";
-@import "@/styles/components/_badge.scss";
-@import "@/styles/components/_border.scss";
+.resume-contact-links {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
 
-h1,
-h2,
-h3 {
-  letter-spacing: -0.02em;
+.resume-contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: var(--color-text-muted);
+  font-size: 0.88rem;
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+.resume-contact-link i:first-child {
+  color: var(--color-accent);
+}
+
+.resume-contact-link:hover,
+.resume-contact-link:focus-visible {
+  color: var(--color-accent-soft);
+}
+
+.resume-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(300px, 1fr);
+  align-items: start;
+  gap: 2rem;
+}
+
+.resume-column-heading {
+  margin-top: var(--space-section-heading-top);
+  margin-bottom: var(--space-section-heading-bottom);
+}
+
+.experience-index {
+  margin: 0 0 0.75rem;
+  color: var(--color-accent-soft);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+}
+
+.experience-title,
+.resume-detail-title {
+  margin: 0;
+  color: var(--color-text-primary);
+  font-size: 1.1rem;
+  font-weight: 650;
+  letter-spacing: -0.025em;
+}
+
+.experience-role {
+  margin: 0.3rem 0 0;
+  color: var(--color-accent);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.experience-description {
+  margin: 0.85rem 0 1.15rem;
+  color: var(--color-text-muted);
+  font-size: 0.88rem;
+  line-height: 1.75;
+}
+
+.skill-group + .skill-group {
+  margin-top: 1.25rem;
+}
+
+.skill-group-title {
+  margin: 0 0 0.65rem;
+  color: var(--color-text-secondary);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.resume-detail-description {
+  margin: 0.35rem 0 0;
+  color: var(--color-text-muted);
+  font-size: 0.84rem;
+  line-height: 1.65;
+}
+
+.resume-detail-period {
+  margin: 0.7rem 0 0;
+  color: var(--color-accent-soft);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.68rem;
+}
+
+.other-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.other-item + .other-item {
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+@media (max-width: 991.98px) {
+  .resume-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .resume-contact-link {
+    transition: none;
+  }
 }
 </style>
