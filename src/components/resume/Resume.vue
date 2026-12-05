@@ -35,68 +35,117 @@
           <section class="resume-experience" aria-labelledby="experience-title">
             <div class="surface-card-stack">
               <article class="surface-card surface-card--interactive surface-card--column surface-card--padded">
-                <p class="experience-index">01 / 2020 – NU</p>
+                <p class="experience-index">01 / SEP 2020 – NU</p>
                 <h3 class="experience-title">itm8 Sverige</h3>
-                <p class="experience-role">Systemutvecklare</p>
+                <p class="experience-role">Systemutvecklare (.NET &amp; Vue.js)</p>
                 <p class="experience-description">
-                  Utveckling och förvaltning av Region Skånes intranät samt
-                  externwebb. Fokus på nyutveckling och optimering i miljöer med
-                  höga krav på säkerhet och tillgänglighet.
+                  Konsultuppdrag med fokus på nyutveckling, vidareutveckling
+                  och förvaltning av webbapplikationer i .NET och Vue.js.
                 </p>
+                <ul class="experience-projects" aria-label="Uppdrag i korthet">
+                  <li>
+                    <strong>Region Skåne – Intranät:</strong>
+                    Förvaltning och vidareutveckling inom frontend, backend och
+                    databas, inklusive API-integrationer, felsökning och
+                    prestandaoptimering.
+                  </li>
+                  <li>
+                    <strong>JVAB:</strong>
+                    Utveckling av tidrapporteringsapplikation i Vue.js 3
+                    (Composition API) och SCSS/SASS med fokus på
+                    användargränssnitt.
+                  </li>
+                  <li>
+                    <strong>Region Skåne – Externwebb:</strong>
+                    Vidareutveckling av frontend- och backendfunktioner i
+                    Optimizely CMS.
+                  </li>
+                  <li>
+                    <strong>Region Skåne – Bidragsportalen:</strong>
+                    Utveckling av ansöknings- och hanteringssystem för
+                    kulturstöd med formulärhantering och systemintegrationer.
+                  </li>
+                </ul>
                 <div class="tech-badges" aria-label="Tekniker">
-                  <span class="tech-badge">.NET (C#)</span>
-                  <span class="tech-badge">Vue.js</span>
-                  <span class="tech-badge">SQL Server</span>
-                  <span class="tech-badge">Optimizely CMS</span>
-                </div>
-              </article>
-
-              <article class="surface-card surface-card--interactive surface-card--column surface-card--padded">
-                <p class="experience-index">02 / 2017 – 2020</p>
-                <h3 class="experience-title">Visma Consulting</h3>
-                <p class="experience-role">Systemutvecklare</p>
-                <p class="experience-description">
-                  Fullstack-utveckling av orderhanteringssystem för Nilsson
-                  Stenhuggeri samt webbapplikationer för lokala energibolag som
-                  Olofströms Kraft.
-                </p>
-                <div class="tech-badges" aria-label="Tekniker">
+                  <span class="tech-badge">C#</span>
                   <span class="tech-badge">.NET</span>
-                  <span class="tech-badge">Angular 2+</span>
-                  <span class="tech-badge">SQL</span>
+                  <span class="tech-badge">Vue.js</span>
+                  <span class="tech-badge">JavaScript</span>
+                  <span class="tech-badge">Optimizely CMS</span>
+                  <span class="tech-badge">REST API</span>
+                  <span class="tech-badge">MS SQL Server</span>
+                  <span class="tech-badge">HTML5</span>
+                  <span class="tech-badge">CSS/SASS</span>
                 </div>
               </article>
 
               <article class="surface-card surface-card--interactive surface-card--column surface-card--padded">
-                <p class="experience-index">03 / 2017</p>
+                <p class="experience-index">02 / AUG 2017 – SEP 2020</p>
+                <h3 class="experience-title">Visma Consulting</h3>
+                <p class="experience-role">Systemutvecklare (Fullstack)</p>
+                <p class="experience-description">
+                  Fullstackutveckling och förvaltning av webbapplikationer och
+                  verksamhetssystem i nära samarbete med kund.
+                </p>
+                <ul class="experience-projects" aria-label="Uppdrag i korthet">
+                  <li>
+                    <strong>Olofströms Kraft &amp; Sölvesborgs Energi:</strong>
+                    Utveckling av webbapplikationer för hantering av
+                    fiberanslutningar och kontaktärenden i frontend och backend,
+                    inklusive kartfunktioner (OpenLayers).
+                  </li>
+                  <li>
+                    <strong>Nilssons Stenhuggeri:</strong>
+                    Nyutveckling av arbetsorderhanteringssystem för uppföljning
+                    och hantering av arbetsordrar.
+                  </li>
+                </ul>
+                <div class="tech-badges" aria-label="Tekniker">
+                  <span class="tech-badge">C#</span>
+                  <span class="tech-badge">.NET Framework</span>
+                  <span class="tech-badge">Angular</span>
+                  <span class="tech-badge">JavaScript</span>
+                  <span class="tech-badge">PostgreSQL</span>
+                  <span class="tech-badge">OpenLayers</span>
+                  <span class="tech-badge">HTML5</span>
+                  <span class="tech-badge">CSS</span>
+                </div>
+              </article>
+
+              <article class="surface-card surface-card--interactive surface-card--column surface-card--padded">
+                <p class="experience-index">03 / JAN 2017 – JULI 2017</p>
                 <h3 class="experience-title">Appcorn</h3>
                 <p class="experience-role">Systemutvecklare</p>
                 <p class="experience-description">
                   Utveckling av Android-applikation för Tekniska Verken riktad
-                  mot deras slutkunder.
+                  mot deras slutkunder, samt webbutveckling.
                 </p>
                 <div class="tech-badges" aria-label="Tekniker">
                   <span class="tech-badge">Android SDK</span>
                   <span class="tech-badge">Java</span>
+                  <span class="tech-badge">XML</span>
                   <span class="tech-badge">AngularJS</span>
+                  <span class="tech-badge">JavaScript</span>
+                  <span class="tech-badge">HTML5</span>
+                  <span class="tech-badge">CSS</span>
                 </div>
               </article>
 
               <article class="surface-card surface-card--interactive surface-card--column surface-card--padded">
-                <p class="experience-index">04 / 2016</p>
+                <p class="experience-index">04 / AUG 2016 – DEC 2016</p>
                 <h3 class="experience-title">Erisma Technologies</h3>
                 <p class="experience-role">Systemutvecklare</p>
                 <p class="experience-description">
-                  Programutveckling samt kundanpassning av arbetsordersystemet
-                  Mobigo.
+                  Vidareutveckling och kundanpassning av arbetsordersystemet
+                  Mobigo för optimering av arbetsflöden.
                 </p>
                 <div class="tech-badges" aria-label="Tekniker">
+                  <span class="tech-badge">C#</span>
+                  <span class="tech-badge">MS SQL Server</span>
                   <span class="tech-badge">JavaScript</span>
                   <span class="tech-badge">VBScript</span>
                   <span class="tech-badge">HTML5</span>
                   <span class="tech-badge">CSS</span>
-                  <span class="tech-badge">C#</span>
-                  <span class="tech-badge">SQL</span>
                 </div>
               </article>
             </div>
@@ -119,8 +168,11 @@
                 <div class="tech-badges" aria-label="Programspråk">
                   <span class="tech-badge">C#</span>
                   <span class="tech-badge">JavaScript</span>
-                  <span class="tech-badge">HTML/CSS</span>
-                  <span class="tech-badge">SQL</span>
+                  <span class="tech-badge">Java</span>
+                  <span class="tech-badge">VBScript</span>
+                  <span class="tech-badge">HTML5</span>
+                  <span class="tech-badge">CSS</span>
+                  <span class="tech-badge">XML</span>
                 </div>
               </div>
 
@@ -128,10 +180,24 @@
                 <h3 class="skill-group-title">Ramverk &amp; Bibliotek</h3>
                 <div class="tech-badges" aria-label="Ramverk och bibliotek">
                   <span class="tech-badge">.NET</span>
+                  <span class="tech-badge">.NET Framework</span>
                   <span class="tech-badge">Vue.js</span>
                   <span class="tech-badge">Angular</span>
+                  <span class="tech-badge">AngularJS</span>
+                  <span class="tech-badge">Android SDK</span>
                   <span class="tech-badge">Bootstrap</span>
                   <span class="tech-badge">Optimizely CMS</span>
+                  <span class="tech-badge">OpenLayers</span>
+                  <span class="tech-badge">REST API</span>
+                  <span class="tech-badge">SCSS/SASS</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <h3 class="skill-group-title">Databaser</h3>
+                <div class="tech-badges" aria-label="Databaser">
+                  <span class="tech-badge">MS SQL Server</span>
+                  <span class="tech-badge">PostgreSQL</span>
                 </div>
               </div>
             </section>
@@ -257,6 +323,38 @@
   color: var(--color-text-muted);
   font-size: 0.88rem;
   line-height: 1.75;
+}
+
+.experience-projects {
+  display: grid;
+  gap: 0.7rem;
+  margin: 0 0 1.15rem;
+  padding: 0;
+  color: var(--color-text-muted);
+  font-size: 0.84rem;
+  line-height: 1.7;
+  list-style: none;
+}
+
+.experience-projects li {
+  position: relative;
+  padding-left: 1rem;
+}
+
+.experience-projects li::before {
+  position: absolute;
+  top: 0.72em;
+  left: 0;
+  width: 0.32rem;
+  height: 0.32rem;
+  border-radius: 50%;
+  background: rgba(var(--color-accent-rgb), 0.7);
+  content: "";
+}
+
+.experience-projects strong {
+  color: var(--color-text-secondary);
+  font-weight: 650;
 }
 
 .skill-group + .skill-group {
